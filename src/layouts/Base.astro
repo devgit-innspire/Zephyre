@@ -191,6 +191,7 @@ const siteConfigJson = JSON.stringify(siteConfig).replace(/</g, '\\u003c');
       </div>
       <div class="wrap footer-base">
         <span>{t(footer.copyright, { year: new Date().getFullYear() })}</span>
+        <span class="footer-credit">Designed &amp; Developed by <a href="https://innspiremedia.com" target="_blank" rel="noopener noreferrer">Innspire Media</a></span>
       </div>
     </footer>
 
@@ -266,7 +267,9 @@ const siteConfigJson = JSON.stringify(siteConfig).replace(/</g, '\\u003c');
   .footer ul a { text-decoration: none; color: var(--on-dark-soft); transition: color 200ms; }
   .footer ul a:hover { color: #fff; }
   .footer-cta p { color: var(--on-dark-soft); }
-  .footer-base { position: relative; z-index: 1; margin-top: 64px; padding-top: 24px; border-top: 1px solid rgba(255, 255, 255, 0.1); font-size: 0.82rem; color: var(--on-dark-soft); }
+  .footer-base { position: relative; z-index: 1; margin-top: 64px; padding-top: 24px; border-top: 1px solid rgba(255, 255, 255, 0.1); font-size: 0.82rem; color: var(--on-dark-soft); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; }
+  .footer-credit a { color: inherit; text-underline-offset: 2px; transition: color 200ms; }
+  .footer-credit a:hover { color: #fff; }
 
   .mobile-bar {
     position: fixed; z-index: 45; left: 12px; right: 12px; bottom: calc(12px + env(safe-area-inset-bottom));
